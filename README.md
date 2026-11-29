@@ -12,6 +12,14 @@ Predicts the posted rate for a truckload from its lane, equipment, weight and da
 | December chart from `score.py` | [`scorer_results/candidate_december.png`](scorer_results/candidate_december.png) |
 | Report (validation and split approach, findings, December chart) | [`reports/Freight_Rate_Model_Report.docx`](reports/Freight_Rate_Model_Report.docx) and [`.pdf`](reports/Freight_Rate_Model_Report.pdf) |
 
+## Demo
+
+![GitHub Actions run summary: tests workflow, run #1, successful, on main at babd15a](Demo/ci-tests-passing.png)
+
+The `tests` workflow passed on `main` at commit `babd15a` (run #1, 2026-11-23 UTC, 40 s). Its log reads `21 passed, 1 skipped in 5.36s`, and the skipped test needs the raw prediction template, which is not committed. The screenshot leaves out the log because GitHub hides job logs from signed-out visitors.
+
+![December chart from score.py](Demo/december-chart.png)
+
 ## Results
 
 Validated with a rolling-origin backtest: train on every month up to a cut-off, then score the next two months,
